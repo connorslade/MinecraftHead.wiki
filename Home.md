@@ -16,6 +16,9 @@
 <dt><a href="#isServerBlocked">isServerBlocked(Server)</a> ⇒ <code>Promise.&lt;Boolean&gt;</code></dt>
 <dd><p>Checks if a minecraft server url / ip is blocked</p>
 </dd>
+<dt><a href="#stats">stats()</a> ⇒ <code>Promise.&lt;Object&gt;</code></dt>
+<dd><p>Gets stats on minecraft sales</p>
+</dd>
 </dl>
 
 <a name="nameToUuid"></a>
@@ -71,3 +74,11 @@ Checks if a minecraft server url / ip is blocked
 | Param | Type | Description |
 | --- | --- | --- |
 | Server | <code>String</code> | Url / Ip |
+
+<a name="stats"></a>
+
+## stats() ⇒ <code>Promise.&lt;Object&gt;</code>
+Gets stats on minecraft sales
+
+**Kind**: global function
+**Returns**: <code>Promise.&lt;Object&gt;</code> - {total, last24h, saleVelocityPerSeconds}
