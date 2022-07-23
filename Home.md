@@ -25,12 +25,6 @@
 <dt><a href="#nameToUuid">nameToUuid(player_string)</a> ⇒ <code>Promise.&lt;Object&gt;</code></dt>
 <dd><p>Get the UUID from a minecraft player name</p>
 </dd>
-<dt><a href="#stats">stats()</a> ⇒ <code>Promise.&lt;Object&gt;</code></dt>
-<dd><p>Gets stats on minecraft sales</p>
-</dd>
-<dt><a href="#statusCheck">statusCheck()</a> ⇒ <code>Promise.&lt;Object&gt;</code></dt>
-<dd><p>Get Status of Mojang Api</p>
-</dd>
 <dt><a href="#uuidToName">uuidToName(player_string)</a> ⇒ <code>Promise.&lt;Object&gt;</code></dt>
 <dd><p>Get the Player Name from a minecraft player UUID</p>
 </dd>
@@ -129,19 +123,6 @@ Get the UUID from a minecraft player name
 | --- | --- | --- |
 | player_string | <code>Object</code> | Player Object or a Uuid as a string |
 
-<a name="stats"></a>
-
-## stats() ⇒ <code>Promise.&lt;Object&gt;</code>
-Gets stats on minecraft sales
-
-**Kind**: global function
-**Returns**: <code>Promise.&lt;Object&gt;</code> - {total, last24h, saleVelocityPerSeconds}
-<a name="statusCheck"></a>
-
-## statusCheck() ⇒ <code>Promise.&lt;Object&gt;</code>
-Get Status of Mojang Api
-
-**Kind**: global function
 <a name="uuidToName"></a>
 
 ## uuidToName(player_string) ⇒ <code>Promise.&lt;Object&gt;</code>
